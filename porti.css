@@ -1,0 +1,1039 @@
+/* =================================
+   MISE EN FORME GÉNÉRALE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fdfcf9;
+    color: #233047;
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1, h2, h3, h4, p {
+    margin-top: 0;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    line-height: 1.12;
+}
+
+h2 {
+    font-size: clamp(30px, 4vw, 48px);
+    color: #15243c;
+    margin-bottom: 24px;
+}
+
+h3 {
+    color: #15243c;
+    line-height: 1.3;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #b88438;
+    outline-offset: 4px;
+}
+
+
+/* =================================
+   MENU DE NAVIGATION
+================================= */
+
+.entete {
+    background-color: #151e35;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid #45516b;
+}
+
+.signature {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.signature span {
+    color: #e9b78e;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e9b78e;
+    border-bottom-color: #e9b78e;
+}
+
+
+/* =================================
+   PAGE D'ACCUEIL
+================================= */
+
+.accueil {
+    background: linear-gradient(
+        125deg,
+        #151e35,
+        #24334f,
+        #30446a
+    );
+    color: white;
+    padding: 65px 7% 35px;
+    overflow: hidden;
+}
+
+.hero-contenu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.intro {
+    flex: 1;
+    max-width: 730px;
+    animation: apparition 1.2s ease-out;
+}
+
+.surtitre {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #795623;
+    margin-bottom: 18px;
+}
+
+.accueil .surtitre {
+    color: #e9b78e;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.bonjour {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 0;
+    color: white;
+}
+
+.accueil h1 {
+    color: #e9b78e;
+    font-size: clamp(42px, 6vw, 82px);
+    margin: 8px 0 20px;
+}
+
+.accueil h1 span {
+    color: white;
+}
+
+.accueil h2 {
+    font-size: 32px;
+    color: white;
+    max-width: 600px;
+}
+
+.presentation {
+    color: #d5dce9;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 620px;
+}
+
+
+/* =================================
+   PHOTO DE PROFIL
+================================= */
+
+.portrait {
+    width: 32%;
+    flex: 0 0 32%;
+    max-width: 340px;
+    text-align: center;
+    position: relative;
+    animation: apparition 1.5s ease-out;
+}
+
+.cadre-portrait {
+    background-color: #e9b78e;
+    padding: 8px;
+    border-radius: 25px;
+    transform: rotate(3deg);
+    box-shadow: 15px 15px 0 rgba(255,255,255,0.1);
+    transition: 0.5s;
+}
+
+.cadre-portrait img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+}
+
+.cadre-portrait:hover {
+    transform: rotate(0deg) scale(1.03);
+}
+
+.portrait-legende {
+    background-color: #f1ebe1;
+    color: #151e35;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 20px auto 0;
+    width: 85%;
+}
+
+
+/* =================================
+   BOUTONS ET LINKEDIN
+================================= */
+
+.actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.bouton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #e9b78e;
+    color: #151e35;
+    padding: 15px 23px;
+    border: 1px solid #e9b78e;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background-color: white;
+    border-color: white;
+    transform: translateY(-4px);
+}
+
+.secondaire {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.secondaire:hover {
+    background-color: white;
+    color: #151e35;
+}
+
+.lien-linkedin {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    padding: 5px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.lien-linkedin img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.lien-linkedin:hover {
+    transform: scale(1.12);
+}
+
+
+/* =================================
+   LES TROIS UNIVERS
+================================= */
+
+.univers {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 55px;
+    padding-top: 25px;
+    border-top: 1px solid #596781;
+}
+
+.domaine {
+    width: 33%;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.domaine span {
+    color: #e9b78e;
+    font-size: 13px;
+}
+
+.domaine h3 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin: 8px 0;
+}
+
+.domaine p {
+    color: #d5dce9;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.domaine:hover {
+    background-color: rgba(255,255,255,0.08);
+    transform: translateY(-5px);
+}
+
+
+/* ANIMATION D'APPARITION */
+
+@keyframes apparition {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =================================
+   SECTIONS GÉNÉRALES
+================================= */
+
+.section {
+    padding: 66px 7%;
+}
+
+.fond-clair {
+    background-color: #f4f0e9;
+}
+
+.description {
+    max-width: 750px;
+    color: #49576b;
+}
+
+.etiquette {
+    color: #795623;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.4px;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   FORMATIONS ACADÉMIQUES
+================================= */
+
+.parcours {
+    border-left: 2px solid #c4a97e;
+    margin-left: 8px;
+    padding-left: 23px;
+}
+
+.formation {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    gap: 20px;
+    border-bottom: 1px solid #ded5c8;
+    padding: 25px 0;
+}
+
+.formation:last-child {
+    border-bottom: none;
+}
+
+.date {
+    color: #795623;
+    font-weight: bold;
+    margin: 0;
+}
+
+.formation h3 {
+    margin-bottom: 6px;
+}
+
+.formation p {
+    margin-bottom: 0;
+}
+
+.mention {
+    color: #795623;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* =================================
+   EXPÉRIENCES PROFESSIONNELLES
+================================= */
+
+.experiences {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.experience {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 35px;
+    padding: 32px;
+    background-color: white;
+    border: 1px solid #e2d9cc;
+    border-left: 5px solid #b88438;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.experience:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px lightgray;
+}
+
+.experience h3 {
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+
+.fonction {
+    color: #795623;
+    font-weight: bold;
+}
+
+.experience-resume {
+    color: #49576b;
+}
+
+.experience ul {
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin: 7px 0;
+}
+
+
+/* =================================
+   COMPÉTENCES PROFESSIONNELLES
+================================= */
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.grille-competences {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.carte {
+    background-color: white;
+    padding: 27px;
+    border: 1px solid #e2d9cc;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.grille-competences .carte {
+    border-top: 3px solid #b88438;
+}
+
+.carte:hover {
+    border-color: #b88438;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px lightgray;
+}
+
+.numero {
+    color: #795623;
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+.carte h3 {
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+
+/* =================================
+   BOÎTE À OUTILS DIGITALE
+================================= */
+
+.outils {
+    margin-top: 35px;
+    padding: 35px;
+    background: linear-gradient(
+        125deg,
+        #151e35,
+        #30446a
+    );
+    color: white;
+    border-radius: 15px;
+}
+
+.outils .surtitre {
+    color: #e9b78e;
+}
+
+.outils h3 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: white;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.outils p {
+    color: #d5dce9;
+}
+
+.outils .tags {
+    gap: 12px;
+}
+
+.outils .tags span {
+    background-color: rgba(255,255,255,0.09);
+    border: 1px solid #71809c;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.outils .tags span:hover {
+    background-color: #e9b78e;
+    color: #151e35;
+    border-color: #e9b78e;
+    transform: translateY(-3px);
+}
+
+
+/* QUALITÉS ET LANGUES */
+
+.qualites {
+    margin-top: 28px;
+    padding: 24px 28px;
+    border: 1px solid #dfd5c6;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.qualites h3 {
+    font-size: 21px;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   PROJET MAISON D'ÉLÉGANCE
+================================= */
+
+.maison {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    background-color: #f1ebe1;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+.image-maison {
+    overflow: hidden;
+    min-height: 350px;
+    position: relative;
+}
+
+.image-maison img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 53% center;
+    animation: zoomMaison 8s ease-in-out infinite alternate;
+}
+
+@keyframes zoomMaison {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+
+}
+
+.image-maison:hover img {
+    animation-play-state: paused;
+}
+
+.texte-maison {
+    padding: 35px;
+}
+
+.texte-maison h3 {
+    font-family: Georgia, serif;
+    color: #63442e;
+    font-size: clamp(29px, 4vw, 44px);
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.texte-maison h4 {
+    margin-bottom: 8px;
+}
+
+
+/* =================================
+   ÉTIQUETTES DES COMPÉTENCES
+================================= */
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.tags span {
+    background-color: #faf6ef;
+    border: 1px solid #d6c6af;
+    color: #63442e;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+
+/* =================================
+   VIDÉOS WORDPRESS ET SHOPIFY
+================================= */
+
+.intertitre {
+    font-size: 25px;
+    margin-top: 40px;
+}
+
+.cadre-video {
+    background-color: #15243c;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 22px;
+}
+
+.barre {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 12px;
+    color: #e8d4b4;
+    font-size: 11px;
+}
+
+video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #e7e4df;
+}
+
+.lecture {
+    border: 1px solid #d6c6af;
+    border-radius: 5px;
+    padding: 8px 12px;
+    background-color: white;
+    color: #15243c;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.lecture:hover {
+    background-color: #f1ebe1;
+}
+
+
+/* =================================
+   CONTACT
+================================= */
+
+.contact {
+    background: linear-gradient(
+        125deg,
+        #151e35,
+        #30446a
+    );
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    color: white;
+    font-size: 48px;
+}
+
+.contact .surtitre {
+    color: #e9c892;
+}
+
+.contact .actions {
+    justify-content: center;
+}
+
+.coordonnees {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.coordonnees > div {
+    background-color: rgba(255,255,255,0.05);
+    border: 1px solid #71809c;
+    border-radius: 8px;
+    padding: 18px 24px;
+    max-width: 100%;
+}
+
+.coordonnees .etiquette {
+    color: #e9c892;
+    margin-bottom: 6px;
+}
+
+.coordonnees a {
+    color: white;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.coordonnees a:hover {
+    color: #e9b78e;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   PIED DE PAGE
+================================= */
+
+footer {
+    background-color: #101c2e;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+
+/* =================================
+   ADAPTATION AUX TABLETTES
+================================= */
+
+@media (max-width: 1050px) {
+
+    .grille-competences {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =================================
+   ADAPTATION AUX SMARTPHONES
+================================= */
+
+@media (max-width: 760px) {
+
+    .entete {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .accueil {
+        padding: 45px 6% 30px;
+    }
+
+    .hero-contenu {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+
+    .intro {
+        width: 100%;
+        text-align: center;
+    }
+
+    .portrait {
+        width: 65%;
+        max-width: 230px;
+        flex: auto;
+        margin: auto;
+    }
+
+    .accueil h1 {
+        font-size: 45px;
+    }
+
+    .accueil h2 {
+        font-size: 25px;
+    }
+
+    .accueil .actions {
+        justify-content: center;
+    }
+
+    .univers {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 30px;
+    }
+
+    .domaine {
+        width: 100%;
+        text-align: center;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .experience,
+    .grille,
+    .grille-competences,
+    .maison,
+    .formation {
+        grid-template-columns: 1fr;
+    }
+
+    .formation {
+        gap: 5px;
+    }
+
+    .texte-maison,
+    .carte,
+    .experience,
+    .outils {
+        padding: 22px;
+    }
+
+    .image-maison {
+        min-height: 240px;
+    }
+
+    .contact h2 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* =================================
+   ACCESSIBILITÉ DES ANIMATIONS
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .intro,
+    .portrait,
+    .image-maison img {
+        animation: none;
+    }
+
+    .carte,
+    .experience,
+    .bouton,
+    .domaine,
+    .cadre-portrait,
+    .lien-linkedin,
+    .outils .tags span {
+        transition: none;
+    }
+
+    .carte:hover,
+    .experience:hover,
+    .bouton:hover,
+    .domaine:hover,
+    .cadre-portrait:hover,
+    .lien-linkedin:hover,
+    .outils .tags span:hover {
+        transform: none;
+    }
+
+}
+/* Vidéo Maison d'Élégance et La Mamounia */
+
+.texte-maison .cadre-video,
+.dashboard-video {
+    width: 100%;
+    margin: 20px auto;
+    border: 2px solid #b88438;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px lightgray;
+    transition: 0.5s;
+}
+
+.texte-maison video,
+.dashboard-video video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    display: block;
+    background-color: #15243c;
+}
+
+/* Animation au passage de la souris */
+
+.texte-maison .cadre-video:hover,
+.dashboard-video:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px lightgray;
+}
+
+/* Bouton de lecture */
+
+.texte-maison .lecture {
+    background-color: #63442e;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.texte-maison .lecture:hover {
+    background-color: #b88438;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .texte-maison .cadre-video,
+    .dashboard-video {
+        transition: none;
+    }
+
+    .texte-maison .cadre-video:hover,
+    .dashboard-video:hover {
+        transform: none;
+    }
+}
+/* Vidéo du tableau de bord La Mamounia */
+
+.dashboard-video {
+    width: 100%;
+    margin: 20px auto;
+    border: 2px solid #b88438;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px lightgray;
+    transition: 0.5s;
+}
+
+.dashboard-video video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    display: block;
+    background-color: #15243c;
+}
+
+/* Animation */
+
+.dashboard-video:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px lightgray;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dashboard-video {
+        transition: none;
+    }
+
+    .dashboard-video:hover {
+        transform: none;
+    }
+}
